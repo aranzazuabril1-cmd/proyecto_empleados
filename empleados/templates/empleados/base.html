@@ -1,0 +1,35 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>{% block title %}Empleados{% endblock %}</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: 'Segoe UI', sans-serif; background: #f0f2f5; color: #333; }
+    header { background: #e5adf0; color: white; padding: 20px 40px; }
+    header h1 { font-size: 24px; }
+    .container { max-width: 900px; margin: 40px auto; padding: 0 20px; }
+    .btn { display: inline-block; padding: 10px 20px; border-radius: 6px; text-decoration: none; font-weight: bold; cursor: pointer; border: none; font-size: 14px; }
+    .btn-primary { background: #84efa3; color: white; }
+    .btn-danger { background: #ed7e7c; color: white; }
+    .btn-warning { background: #f4ce84; color: white; }
+    .btn-secondary { background: #aaa; color: white; }
+    table { width: 100%; border-collapse: collapse; background: white; border-radius: 8px; overflow: hidden; box-shadow: 0 2px 8px rgba(0,0,0,0.1); margin-top: 20px; }
+    th { background: #e5adf0; color: white; padding: 14px 16px; text-align: left; }
+    td { padding: 12px 16px; border-bottom: 1px solid #eee; }
+    tr:hover { background: #f9f9f9; }
+    .card { background: white; border-radius: 8px; padding: 30px; box-shadow: 0 2px 8px rgba(0,0,0,0.1); margin-top: 20px; }
+    .card h2 { margin-bottom: 20px; color: #72e99f; }
+    label { display: block; margin-bottom: 6px; font-weight: bold; }
+    input, select { width: 100%; padding: 10px; border: 1px solid #ddd; border-radius: 6px; margin-bottom: 16px; font-size: 14px; }
+    .actions { display: flex; gap: 8px; }
+    .alert { background: #fff3cd; border: 1px solid #f4ce84; padding: 16px; border-radius: 6px; margin-bottom: 20px; }
+  </style>
+</head>
+<body>
+  <header><h1>🏢 Sistema de Empleados</h1></header>
+  <div class="container">
+    {% block content %}{% endblock %}
+  </div>
+</body>
+</html>

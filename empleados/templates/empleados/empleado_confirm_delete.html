@@ -1,0 +1,17 @@
+﻿{% extends 'empleados/base.html' %}
+{% block title %}Eliminar Empleado{% endblock %}
+{% block content %}
+<div class="card">
+  <h2>Eliminar Empleado</h2>
+  <div class="alert">
+    ¿Estás seguro de que deseas eliminar a <strong>{{ object.nombre }}</strong> (ID: {{ object.id }})?
+  </div>
+  <form method="post">
+    {% csrf_token %}
+    <div class="actions">
+      <button type="submit" class="btn btn-danger">Sí, eliminar</button>
+      <a href="{% url 'empleado_list' %}" class="btn btn-secondary">Cancelar</a>
+    </div>
+  </form>
+</div>
+{% endblock %}
